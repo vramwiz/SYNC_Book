@@ -49,4 +49,4 @@ AviUtl2 を終了した状態で、`Plugin` 内の `SYNC_Book` フォルダー�
 
 ## ライセンス
 
-Copyright (c) 2026 VRAMの魔術師。本体は GPL-3.0-only、AviUtl ExEdit2 Plugin SDK 由来の定義は MIT ライセンスです。[LICENSE](LICENSE) · [第三者ライセンス](THIRD_PARTY_NOTICES.md)
+Copyright (c) 2026 VRAMの魔術師。本体は GPL-3.0-onlyです。[LICENSE](LICENSE) · [共通基盤の由来](COMPONENT_NOTICES.md)
